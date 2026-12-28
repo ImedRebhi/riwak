@@ -5,6 +5,8 @@
 ### لا تقرأ القصة. ادخلها.
 **Don't just read the story. Step inside it.**
 
+صمّمه **عماد الربحي** · Designed by **Imed Rebhi**
+
 <img src="screenshots/home.png" width="250" alt="Home screen"> <img src="screenshots/reading-1.png" width="250" alt="Reading screen"> <img src="screenshots/reading-2.png" width="250" alt="A different mood">
 
 </div>
